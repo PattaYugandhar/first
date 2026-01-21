@@ -1,0 +1,117 @@
+                                                                                                   DOCUMENTATION
+NAME: PATTA YUGANDHAR
+Date:16/09/2024
+PROJECT: ADDRESS BOOK
+Description:
+         In this project ,each person's contact information including name, phone no, and email id will be stored in file in structure array format.
+  
+         Concepts:
+                             -> Concepts of C programming
+                             -> Function and pointers.
+                             -> String manipulations.
+                             -> Loops.
+                             -> File Handling.
+                             -> Error handling.
+        Requirements:
+             1. ADD CONTACT
+             2. SEARCH CONTACT
+             3. EDIT CONTACT
+             4. DELETE CONATACT
+             5. SAVE CONTACT
+             6. LIST CONTACT
+
+Functions used in this projects:
+Initialize contact:
+            In this function i take all the contacts in the file to addressBook structure using fscanf.
+            in this function i am using strtok string function to separate the name, phone no and email id using comma.
+
+1.Create contact:
+            In this function i am reading name ,phone number and mail id for creating new contact.
+            After reading, checking for that name ,phone number and mail id is already exists or not. If already available then i didn't copy it to new contact.
+           Input: Name: ganesh
+                  phone number: 799532309
+                  Mail Id: Gani@mail.com
+           output: Contact added successfully 
+
+2.Search Contact:
+             In this function i am searching contact based on 1.Name and 2.Mail id
+             here iam using switch case;
+             if i enter 1  it shows name to enter, if name is entered, based on that name contacts is printed  
+             *input: ganesh
+             *output: 1.ganesh      7995323039       gani@.com
+                      2.Manoj       7653456678       manu@gmail.com
+              if i enter 2 it shows maild id to enter, if mail id is entered,based on that contacts is printed
+              *input: gani
+             *output: 1.ganesh      7995323039       gani@.com
+                      2.Manoj       7653456678       manu@gmail.com
+
+3.Edit contact:
+               In this function i am editing contact based on 1.Name and 2.Mail id
+               here i used strstr function.
+               if i enter 1 it shows name to enter, if  name is enter, based on that name contacts is printed  
+             *input: ga
+             *output: 1.ganesh      7995323039       gani@.com
+                      2.Manoj       7653456678       manu@gmail.com
+               out of these two we need to select one contact to edit.
+               if option is 1 and name entered is ganesh
+               Then it shows which part of the contact to edit like name, phone number and mail id.
+               if you enter 1. then compiler ask for new name to edit contact.
+               after entering the name, it checks if that name is already exists or not, if not that name is edited successfully.
+               like this based on name also contact is edited.
+            #whole process: Enter YOUR CHOICE: 3
+Enter THE OPTION:
+1. NAME
+2. EMAIL
+1
+ENTER THE NAME: Ramu
+1. NAME: Ramu   PHONE NO: 9524762418        EMAIL: Ramu123@gmail.com
+ENTER THE SERIAL NUMBER TO EDIT THE CONTACT:1 
+1. NAME
+2. PHONE NUMBER
+3. EMAIL
+1
+ENTER THE NEW NAME: Kumar
+NAME UPDATED SUCCESSFULLY
+
+Enter THE OPTION:
+1. NAME
+2. EMAIL
+1
+ENTER THE EMAIL ID: Ramu
+1. NAME: Ramu   PHONE NO: 9524762418        EMAIL: Ramu123@gmail.com
+ENTER THE SERIAL NUMBER TO EDIT THE CONTACT:1 
+1. NAME
+2. PHONE NUMBER
+3. EMAIL
+2
+ENTER THE NEW PHONE NO: 9361234434
+PHONE NO UPDATED SUCCESSFULLY
+
+4.Delete contact:
+  In this function i am deleting contact based on 1.Name and 2.phone number, 3.Mail id
+SELECT THE NUMBER TO DELETE FROM CONTACT
+ENTER THE OPTION:
+1. NAME
+2. PHONE
+3. EMAIL
+1
+ENTER YOUR NUMBER:1
+ENTER THE NAME TO DELETE FROM ADDRESSBOOK: Ramu
+CONTACTS:
+INDEX 1: NAME: Ramu, Phone: 9524762418, EMAIL: Ramu123@gmail.com
+ENTER THE INDEX NUMBER TO  DELETE FROM ADDRESSBOOK: 1
+CONTACT HAVE BEEN DELETED SUCCESSFULLY.
+
+5.List contact:
+ENTER YOUR CHOICE:5
+
+CONTACT LIST
+Ganesh  1234567890     Gani@gmail.com
+NAVEEN   0123456789     naveen@gmail.com
+SIVA     9548837560     siva@gmail.com
+
+6.Save and Exit:
+     If i enter choice =6
+     compiler comes to this function and save all the contacts. 
+     In this function saving contacts from addressbook structure to file.txt
+     here for saving contacts i used fprintf and and fclose.  
